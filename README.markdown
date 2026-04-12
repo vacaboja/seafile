@@ -47,7 +47,6 @@ Command line client: [Seafile-cli-9.0.18+1-x86_64.AppImage](https://ciovil.li/va
 To run an AppImage, follow the [official instructions](https://help.seafile.com/syncing_client/install_linux_client/).
 
 These AppImages are based on the official Seafile AppImage bundles with only the `seafile-daemon` component replaced by this project's modified version.
-Additionally, the AppImages provided here also fix [this bug](https://forum.seafile.com/t/bug-seafile-cli-appimage-9-0-16-spawns-persistent-processes-and-leaves-fuse-mounts-after-start-stop-cycles) in the official ones.
 
 ### Debian package
 
